@@ -7,7 +7,15 @@
 </p>
 
 ---
+## INDALIVO Ecosystem Overview
 
+The diagram below illustrates the 12 interconnected product domains that form the broader INDALIVO Global Business Ecosystem.
+
+<p align="center">
+  <img src="indalivo-ecosystem-diagram.png" alt="INDALIVO Global Business Ecosystem — 12 interconnected product domains" width="100%">
+</p>
+
+---
 ## 1. Project Overview
 
 **INDALIVO** is an independently developed technology platform envisioned to evolve into a Global Business Ecosystem.
