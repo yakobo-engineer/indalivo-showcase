@@ -329,3 +329,39 @@ INDALIVO represents an ambitious long-term development vision: connecting busine
 <p align="center">
   <em>Built with a global vision. Developed through engineering discipline. Growing through collaboration.</em>
 </p>
+
+---
+
+## 14. Product Screenshots
+
+The following screenshots provide a visual overview of selected INDALIVO application interfaces and workflows.
+
+### Authentication and Platform Navigation
+
+![Sign In](docs/screenshots/signin.png)
+![Sign Up](docs/screenshots/signup.png)
+![Platform Navigation](docs/screenshots/tile.png)
+
+### Business Dashboard and Operations
+
+![Business Dashboard](docs/screenshots/dashboard.png)
+![Product Catalogue](docs/screenshots/products.png)
+![Product Categories](docs/screenshots/categories.png)
+![Purchasing](docs/screenshots/purchases.png)
+![Purchase Form](docs/screenshots/purchase_form.png)
+![Inventory](docs/screenshots/inventory.png)
+![Stock Taking](docs/screenshots/stocktake.png)
+![Sales](docs/screenshots/sales.png)
+![Reports](docs/screenshots/reports.png)
+![Credits Interface](docs/screenshots/credits.png)
+
+### Publishing and Discovery
+
+![Publishing Hub](docs/screenshots/publishing.png)
+![Publishing Discovery](docs/screenshots/discovery.png)
+
+The discovery interface is under active development. The following screenshot documents an empty discovery-feed state rather than implying that populated discovery content is already available.
+
+![Discovery Empty State](docs/screenshots/discovery_empty.png)
+
+These screenshots demonstrate selected interface states. They should not be interpreted as evidence that every product domain or workflow is complete or commercially available.
